@@ -1,4 +1,4 @@
-# Young IPO NSE EQ symbols (listed last 365d) refreshed from https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv at 2026-12-14 10:58:15 IST
+# Young IPO NSE EQ symbols (listed last 365d) refreshed from https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv at 2026-12-15 10:49:04 IST
 3BBLACKBIO
 AARNAV
 AASTHA
@@ -219,6 +219,7 @@ MERCANTILE
 MERCURYEV
 METROGLOBL
 MIIL
+MILEGEARS
 MILKYMIST
 MINALIND
 MITSU
@@ -320,7 +321,6 @@ SINGERIND
 SKCIL
 SKYWAYS
 SMT
-SONA
 SONAL
 SPECTSTM
 SPELS
