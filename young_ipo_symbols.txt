@@ -1,4 +1,4 @@
-# Young IPO NSE EQ symbols (listed last 365d) refreshed from https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv at 2026-12-15 10:49:04 IST
+# Young IPO NSE EQ symbols (listed last 365d) refreshed from https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv at 2026-12-16 09:52:19 IST
 3BBLACKBIO
 AARNAV
 AASTHA
@@ -83,7 +83,6 @@ CMRGREEN
 COCKERILL
 COMPEAU
 CORDELIA
-CORONA
 CPL
 CRAVATEX
 CRYSTALCP
@@ -152,6 +151,7 @@ ICICIAMC
 IGLSPIRITS
 IIRM
 INA
+INCRDFIN
 INDOKEM
 INDOMIM
 INDPRUD
@@ -376,6 +376,7 @@ VEDPOWER
 VEEFIN
 VEEGALAND
 VELJAN
+VERITASFIN
 VGCL
 VIJSOLX
 VIRTUALG
@@ -388,7 +389,6 @@ VNL
 VOEPL
 VOGL
 VOITHPAPR
-WAKEFIT
 WATERBASE
 WELSPLSOL
 WHBRADY
