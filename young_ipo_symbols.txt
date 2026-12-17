@@ -1,4 +1,4 @@
-# Young IPO NSE EQ symbols (listed last 365d) refreshed from https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv at 2026-12-16 09:52:19 IST
+# Young IPO NSE EQ symbols (listed last 365d) refreshed from https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv at 2026-12-17 09:53:33 IST
 3BBLACKBIO
 AARNAV
 AASTHA
@@ -55,7 +55,6 @@ BELDING
 BENARAS
 BENGALASM
 BHARATCOAL
-BI
 BIMETAL
 BIRLAPREC
 BLACKROSE
@@ -113,6 +112,7 @@ ESFL
 EVONILE
 FEDDERSHOL
 FERMENTA
+FIBE
 FOODLINK
 FRACTAL
 FREDUN
@@ -195,6 +195,7 @@ KUSUMGAR
 KWIL
 LAHOTIOV
 LAKSHMIMIL
+LALBABA
 LALITHAA
 LANCER
 LASERPOWER
