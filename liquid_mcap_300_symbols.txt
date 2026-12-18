@@ -1,4 +1,4 @@
-# Liquid NSE EQ/BE symbols (MCap > Rs 300 Cr, 30d avg turnover >= Rs 1.0 Cr) refreshed at 2026-12-18 11:32:28 IST
+# Liquid NSE EQ/BE symbols (MCap > Rs 300 Cr, 30d avg turnover >= Rs 1.0 Cr) refreshed at 2026-12-18 12:32:16 IST
 360ONE
 3BBLACKBIO
 3MINDIA
@@ -628,7 +628,6 @@ INDIASHLTR
 INDIGO
 INDIGOPNTS
 INDNIPPON
-INDOAMIN
 INDOBORAX
 INDOCO
 INDOMIM
