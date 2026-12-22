@@ -1,4 +1,4 @@
-# Young IPO NSE EQ symbols (listed last 365d) refreshed from https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv at 2026-12-21 10:09:35 IST
+# Young IPO NSE EQ symbols (listed last 365d) refreshed from https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv at 2026-12-22 09:58:55 IST
 3BBLACKBIO
 AARNAV
 AASTHA
@@ -218,6 +218,7 @@ MAJESAUT
 MANIKA
 MANIPALHOS
 MARSONS
+MATANGI
 MCCHRLS-B
 MEDICAPQ
 MENNPIS
@@ -262,7 +263,6 @@ PARASHLTH
 PARIN
 PARNAXLAB
 PBMPOLY
-PERMAGN
 PERNIASPOP
 PHOENXINTL
 PIONRINV
